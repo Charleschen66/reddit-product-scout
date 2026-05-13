@@ -1,0 +1,52 @@
+{
+  "task_name": "diesel_sensor_monitor",
+  "objective": "监控柴油传感器相关用户讨论，发现产品改进机会和新品方向",
+  "target_users": "柴油车车主、卡车司机、维修技师",
+  "subreddits": [
+    "MechanicAdvice",
+    "Diesel",
+    "Truckers",
+    "AskMechanics",
+    "CarRepair"
+  ],
+  "keyword_buckets": {
+    "en": [
+      "diesel sensor",
+      "fuel rail sensor",
+      "oil pressure sensor",
+      "rail pressure sensor",
+      "diesel engine sensor"
+    ],
+    "zh": [
+      "柴油传感器",
+      "油轨传感器",
+      "机油压力传感器"
+    ],
+    "pain_points": [
+      "replacement",
+      "failure",
+      "not working",
+      "code P",
+      "install",
+      "fitment",
+      "compatible"
+    ]
+  },
+  "business_focus": [
+    "product_dev",
+    "review_risk",
+    "operations",
+    "competitor"
+  ],
+  "output": {
+    "report_path": "reports/",
+    "memory_path": "memory/reddit_signals.md"
+  },
+  "scrape_settings": {
+    "limit_per_subreddit": 50,
+    "sort_by": "new",
+    "time_filter": "month",
+    "include_comments": true,
+    "comment_depth": 3
+  }
+}
